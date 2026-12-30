@@ -1,0 +1,254 @@
+{
+  "bahrainwec_2023/bahrainwec": {
+    "file": "bahrainwec-2023-bahrainwec.webp",
+    "x": 177.8,
+    "z": 131.7,
+    "width": 2876.2,
+    "height": 1617.9
+  },
+  "bahrainwec_2023/bahrainwec_endce": {
+    "file": "bahrainwec-2023-bahrainwec-endce.webp",
+    "x": 192.2,
+    "z": 131.7,
+    "width": 2875.9,
+    "height": 1617.7
+  },
+  "bahrainwec_2023/bahrainwec_outer": {
+    "file": "bahrainwec-2023-bahrainwec-outer.webp",
+    "x": 192.2,
+    "z": 131.6,
+    "width": 2876.9,
+    "height": 1618.2
+  },
+  "bahrainwec_2023/bahrainwec_paddock": {
+    "file": "bahrainwec-2023-bahrainwec-paddock.webp",
+    "x": 132.6,
+    "z": 131.7,
+    "width": 2876.1,
+    "height": 1617.8
+  },
+  "barcelona_2025/barcelonaelms": {
+    "file": "barcelona-2025-barcelonaelms.webp",
+    "x": -165.3,
+    "z": -88.1,
+    "width": 2801.9,
+    "height": 1576.1
+  },
+  "cotawec_2024/cotawec": {
+    "file": "cotawec-2024-cotawec.webp",
+    "x": 146.8,
+    "z": 102.8,
+    "width": 2535.9,
+    "height": 1426.5
+  },
+  "cotawec_2024/cotawec_national": {
+    "file": "cotawec-2024-cotawec-national.webp",
+    "x": -259.5,
+    "z": 207.6,
+    "width": 2030.5,
+    "height": 1142.1
+  },
+  "daytona_2026/daytonarc": {
+    "file": "daytona-2026-daytonarc.webp",
+    "x": 282.2,
+    "z": 323.9,
+    "width": 3420.4,
+    "height": 1924
+  },
+  "fujiwec_2023/fujiwec": {
+    "file": "fujiwec-2023-fujiwec.webp",
+    "x": -18.7,
+    "z": 175.9,
+    "width": 3052,
+    "height": 1716.8
+  },
+  "fujiwec_2023/fujiwec_cl": {
+    "file": "fujiwec-2023-fujiwec-cl.webp",
+    "x": -18.7,
+    "z": 176,
+    "width": 3051.8,
+    "height": 1716.6
+  },
+  "imolawec_2024/imolaelms": {
+    "file": "imolawec-2024-imolaelms.webp",
+    "x": -234.8,
+    "z": 364.2,
+    "width": 2454,
+    "height": 1380.4
+  },
+  "imolawec_2024/imolawec": {
+    "file": "imolawec-2024-imolawec.webp",
+    "x": -234.8,
+    "z": 364.2,
+    "width": 2454,
+    "height": 1380.4
+  },
+  "interlagos_2024/interlagoswec": {
+    "file": "interlagos-2024-interlagoswec.webp",
+    "x": 172,
+    "z": -67.6,
+    "width": 2510.9,
+    "height": 1412.4
+  },
+  "lagunaseca_2026/lagunaseca": {
+    "file": "lagunaseca-2026-lagunaseca.webp",
+    "x": -9,
+    "z": 7,
+    "width": 2339.9,
+    "height": 1316.2
+  },
+  "lemans_2023/lemanswec": {
+    "file": "lemans-2023-lemanswec.webp",
+    "x": 1100.4,
+    "z": 360.2,
+    "width": 13060,
+    "height": 7346.2
+  },
+  "lemans_2023/lemanswec_mulsanne": {
+    "file": "lemans-2023-lemanswec-mulsanne.webp",
+    "x": 1100.4,
+    "z": 360.2,
+    "width": 13059.9,
+    "height": 7346.2
+  },
+  "monza_2023/monzawec": {
+    "file": "monza-2023-monzawec.webp",
+    "x": 313.1,
+    "z": -144.6,
+    "width": 5210.1,
+    "height": 2930.7
+  },
+  "monza_2023/monzawec_grande": {
+    "file": "monza-2023-monzawec-grande.webp",
+    "x": 313.2,
+    "z": -144.6,
+    "width": 5210.1,
+    "height": 2930.7
+  },
+  "paulricard_2025/paulricard1a": {
+    "file": "paulricard-2025-paulricard1a.webp",
+    "x": -84.8,
+    "z": -119.6,
+    "width": 2942.8,
+    "height": 1655.3
+  },
+  "paulricard_2025/paulricard1a-v2": {
+    "file": "paulricard-2025-paulricard1a-v2.webp",
+    "x": -84.9,
+    "z": -119.6,
+    "width": 2942.7,
+    "height": 1655.3
+  },
+  "paulricard_2025/paulricard1a-v2-short": {
+    "file": "paulricard-2025-paulricard1a-v2-short.webp",
+    "x": -87.4,
+    "z": -236,
+    "width": 2842.6,
+    "height": 1598.9
+  },
+  "paulricard_2025/paulricard3a": {
+    "file": "paulricard-2025-paulricard3a.webp",
+    "x": 322.8,
+    "z": 82.6,
+    "width": 1972.3,
+    "height": 1109.4
+  },
+  "paulricard_2025/paulricardelms": {
+    "file": "paulricard-2025-paulricardelms.webp",
+    "x": -84.9,
+    "z": -119.6,
+    "width": 2942.7,
+    "height": 1655.3
+  },
+  "portimaowec_2023/portimaoelms": {
+    "file": "portimaowec-2023-portimaoelms.webp",
+    "x": 65.1,
+    "z": 34.8,
+    "width": 2769.7,
+    "height": 1558
+  },
+  "portimaowec_2023/portimaowec": {
+    "file": "portimaowec-2023-portimaowec.webp",
+    "x": 65.1,
+    "z": 34.8,
+    "width": 2769.7,
+    "height": 1558
+  },
+  "qatar_2024/qatarwec": {
+    "file": "qatar-2024-qatarwec.webp",
+    "x": 278.1,
+    "z": -400.7,
+    "width": 3532.6,
+    "height": 1987.1
+  },
+  "qatar_2024/qatarwec_short": {
+    "file": "qatar-2024-qatarwec-short.webp",
+    "x": 278.2,
+    "z": -192.9,
+    "width": 2535,
+    "height": 1425.9
+  },
+  "sebring_2023/sebringwec": {
+    "file": "sebring-2023-sebringwec.webp",
+    "x": 44.2,
+    "z": -286.7,
+    "width": 2381.6,
+    "height": 1339.6
+  },
+  "sebring_2023/sebringwec_school": {
+    "file": "sebring-2023-sebringwec-school.webp",
+    "x": 77.1,
+    "z": -73.2,
+    "width": 1539.6,
+    "height": 866
+  },
+  "silverstone_2025/silverstone_international": {
+    "file": "silverstone-2025-silverstone-international.webp",
+    "x": -2.4,
+    "z": 344.1,
+    "width": 2414.7,
+    "height": 1358.2
+  },
+  "silverstone_2025/silverstone_national": {
+    "file": "silverstone-2025-silverstone-national.webp",
+    "x": 115,
+    "z": -538.1,
+    "width": 1607,
+    "height": 903.9
+  },
+  "silverstone_2025/silverstoneelms": {
+    "file": "silverstone-2025-silverstoneelms.webp",
+    "x": 41.5,
+    "z": -12.9,
+    "width": 4128.3,
+    "height": 2322.2
+  },
+  "silverstone_2025/silverstonewec": {
+    "file": "silverstone-2025-silverstonewec.webp",
+    "x": 41.5,
+    "z": -12.9,
+    "width": 4128.3,
+    "height": 2322.2
+  },
+  "spa_2023/spaelms": {
+    "file": "spa-2023-spaelms.webp",
+    "x": 69.7,
+    "z": 42.1,
+    "width": 4893,
+    "height": 2752.3
+  },
+  "spa_2023/spawec": {
+    "file": "spa-2023-spawec.webp",
+    "x": 69.7,
+    "z": 42.1,
+    "width": 4893,
+    "height": 2752.3
+  },
+  "spa_2023/spawec_endce": {
+    "file": "spa-2023-spawec-endce.webp",
+    "x": 69.8,
+    "z": 42.1,
+    "width": 4893,
+    "height": 2752.3
+  }
+}

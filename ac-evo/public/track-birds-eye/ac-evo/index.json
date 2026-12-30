@@ -1,0 +1,261 @@
+{
+  "[\"Brands Hatch\",\"GP\"]": {
+    "file": "brands-hatch-gp.webp",
+    "x": -7.6,
+    "z": 22.4,
+    "width": 2248.6,
+    "height": 1264.9
+  },
+  "[\"Brands Hatch\",\"Indy\"]": {
+    "file": "brands-hatch-indy.webp",
+    "x": -129.3,
+    "z": -251.1,
+    "width": 935.8,
+    "height": 526.4
+  },
+  "[\"Circuit Of The Americas\",\"Club\"]": {
+    "file": "circuit-of-the-americas-club.webp",
+    "x": 1934.6,
+    "z": -553.7,
+    "width": 1089,
+    "height": 612.6
+  },
+  "[\"Circuit Of The Americas\",\"GP\"]": {
+    "file": "circuit-of-the-americas-gp.webp",
+    "x": 1429.6,
+    "z": -229.9,
+    "width": 2570.7,
+    "height": 1446
+  },
+  "[\"Circuit Of The Americas\",\"National\"]": {
+    "file": "circuit-of-the-americas-national.webp",
+    "x": 1024.4,
+    "z": -119.8,
+    "width": 2042.4,
+    "height": 1148.8
+  },
+  "[\"Donington Park\",\"GP\"]": {
+    "file": "donington-park-gp.webp",
+    "x": 29.4,
+    "z": -4.9,
+    "width": 1845.7,
+    "height": 1038.2
+  },
+  "[\"Donington Park\",\"National\"]": {
+    "file": "donington-park-national.webp",
+    "x": 29.5,
+    "z": -29.8,
+    "width": 1845.8,
+    "height": 1038.3
+  },
+  "[\"Fuji Speedway\",\"GP Short\"]": {
+    "file": "fuji-speedway-gp-short.webp",
+    "x": 112.8,
+    "z": -224.4,
+    "width": 3096.4,
+    "height": 1741.7
+  },
+  "[\"Fuji Speedway\",\"GP\"]": {
+    "file": "fuji-speedway-gp.webp",
+    "x": 112.8,
+    "z": -224.4,
+    "width": 3096.5,
+    "height": 1741.8
+  },
+  "[\"Imola\",\"GP\"]": {
+    "file": "imola-gp.webp",
+    "x": -29.9,
+    "z": -14.7,
+    "width": 2455.4,
+    "height": 1381.1
+  },
+  "[\"Kyalami\",\"GP\"]": {
+    "file": "kyalami-gp.webp",
+    "x": -32.9,
+    "z": -13,
+    "width": 1993.9,
+    "height": 1121.5
+  },
+  "[\"Laguna Seca\",\"GP\"]": {
+    "file": "laguna-seca-gp.webp",
+    "x": -9.1,
+    "z": 7.6,
+    "width": 2340.1,
+    "height": 1316.3
+  },
+  "[\"Monza\",\"GP\"]": {
+    "file": "monza-gp.webp",
+    "x": 230.7,
+    "z": -40.8,
+    "width": 5208.9,
+    "height": 2930
+  },
+  "[\"Mount Panorama\",\"GP\"]": {
+    "file": "mount-panorama-gp.webp",
+    "x": -301,
+    "z": 453.8,
+    "width": 5179,
+    "height": 2913.2
+  },
+  "[\"Nurburgring\",\"24h\"]": {
+    "file": "nurburgring-24h.webp",
+    "x": 3754.9,
+    "z": 4178.9,
+    "width": 15206.3,
+    "height": 8553.6
+  },
+  "[\"Nurburgring\",\"Gp Strecke\"]": {
+    "file": "nurburgring-gp-strecke.webp",
+    "x": 2283.6,
+    "z": 6582.5,
+    "width": 3675.9,
+    "height": 2067.7
+  },
+  "[\"Nurburgring\",\"Nordschleife\"]": {
+    "file": "nurburgring-nordschleife.webp",
+    "x": 3754.5,
+    "z": 3435,
+    "width": 11636.5,
+    "height": 6545.5
+  },
+  "[\"Nurburgring\",\"Sprint\"]": {
+    "file": "nurburgring-sprint.webp",
+    "x": 2360.8,
+    "z": 6289.9,
+    "width": 2271.2,
+    "height": 1277.6
+  },
+  "[\"Nurburgring\",\"Touristenfahrten\"]": {
+    "file": "nurburgring-touristenfahrten.webp",
+    "x": 3754.5,
+    "z": 3435,
+    "width": 11636.5,
+    "height": 6545.5
+  },
+  "[\"Oulton Park\",\"Fosters\"]": {
+    "file": "oulton-park-fosters.webp",
+    "x": -11,
+    "z": -225.4,
+    "width": 2203.6,
+    "height": 1239.5
+  },
+  "[\"Oulton Park\",\"International\"]": {
+    "file": "oulton-park-international.webp",
+    "x": 19,
+    "z": 28,
+    "width": 3419.8,
+    "height": 1923.6
+  },
+  "[\"Paul Ricard\",\"Layout 1A-V2\"]": {
+    "file": "paul-ricard-layout-1a-v2.webp",
+    "x": 1555.8,
+    "z": -1677.1,
+    "width": 2940.8,
+    "height": 1654.2
+  },
+  "[\"Paul Ricard\",\"Layout 1C-V2\"]": {
+    "file": "paul-ricard-layout-1c-v2.webp",
+    "x": 1555.9,
+    "z": -1677.1,
+    "width": 2940.6,
+    "height": 1654.1
+  },
+  "[\"Paul Ricard\",\"Layout 3A\"]": {
+    "file": "paul-ricard-layout-3a.webp",
+    "x": 1965.4,
+    "z": -1474.5,
+    "width": 1968.3,
+    "height": 1107.2
+  },
+  "[\"Paul Ricard\",\"Layout 3C\"]": {
+    "file": "paul-ricard-layout-3c.webp",
+    "x": 1965.4,
+    "z": -1474.5,
+    "width": 1968.2,
+    "height": 1107.1
+  },
+  "[\"Red Bull Ring\",\"GP\"]": {
+    "file": "red-bull-ring-gp.webp",
+    "x": 26.7,
+    "z": 11.1,
+    "width": 1879.8,
+    "height": 1057.4
+  },
+  "[\"Red Bull Ring\",\"National\"]": {
+    "file": "red-bull-ring-national.webp",
+    "x": 188.9,
+    "z": 178.6,
+    "width": 1267.6,
+    "height": 713
+  },
+  "[\"Road Atlanta\",\"GP\"]": {
+    "file": "road-atlanta-gp.webp",
+    "x": -10.1,
+    "z": -49.3,
+    "width": 3882.9,
+    "height": 2184.1
+  },
+  "[\"Sebring International Raceway\",\"GP\"]": {
+    "file": "sebring-international-raceway-gp.webp",
+    "x": -1.1,
+    "z": -135.1,
+    "width": 2379.8,
+    "height": 1338.6
+  },
+  "[\"Spa-Francorchamps\",\"GP\"]": {
+    "file": "spa-francorchamps-gp.webp",
+    "x": -825.4,
+    "z": -1193.6,
+    "width": 4892.4,
+    "height": 2752
+  },
+  "[\"Suzuka\",\"East\"]": {
+    "file": "suzuka-east.webp",
+    "x": 574.6,
+    "z": 7.8,
+    "width": 1377.3,
+    "height": 774.7
+  },
+  "[\"Suzuka\",\"GP\"]": {
+    "file": "suzuka-gp.webp",
+    "x": -82.9,
+    "z": 9.4,
+    "width": 2905.5,
+    "height": 1634.3
+  },
+  "[\"Suzuka\",\"West\"]": {
+    "file": "suzuka-west.webp",
+    "x": -541.7,
+    "z": 6.8,
+    "width": 1666.9,
+    "height": 937.6
+  },
+  "[\"Watkins Glen International\",\"GP Inner Loop\"]": {
+    "file": "watkins-glen-international-gp-inner-loop.webp",
+    "x": 1436.3,
+    "z": 1077.5,
+    "width": 4214,
+    "height": 2370.4
+  },
+  "[\"Watkins Glen International\",\"GP\"]": {
+    "file": "watkins-glen-international-gp.webp",
+    "x": 1436.3,
+    "z": 1077.5,
+    "width": 4213.6,
+    "height": 2370.2
+  },
+  "[\"Watkins Glen International\",\"Short Inner Loop\"]": {
+    "file": "watkins-glen-international-short-inner-loop.webp",
+    "x": 1436.3,
+    "z": 984.8,
+    "width": 3769.2,
+    "height": 2120.2
+  },
+  "[\"Watkins Glen International\",\"Short\"]": {
+    "file": "watkins-glen-international-short.webp",
+    "x": 1436.3,
+    "z": 984.9,
+    "width": 3769.2,
+    "height": 2120.2
+  }
+}
