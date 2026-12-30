@@ -1,0 +1,70 @@
+name: Check
+
+on:
+  pull_request:
+
+# Pull requests from forks run with these same read-only rights and without secrets.
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check changed files
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      # The merge commit; its first parent is the branch the pull request goes into.
+      - uses: actions/checkout@v7
+        with:
+          path: packs
+          fetch-depth: 2
+          persist-credentials: false
+      # The tools that check and build packs are part of RaceIQ. `raceiq-commit` names the commit to use.
+      - name: Read the RaceIQ commit
+        id: raceiq
+        working-directory: packs
+        run: |
+          commit="$(tr -d '[:space:]' < raceiq-commit)"
+          if ! [[ "$commit" =~ ^[0-9a-f]{40}$ ]]; then echo "::error file=raceiq-commit::raceiq-commit must contain one full commit hash"; exit 1; fi
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          repository: SpeedHQ/RaceIQ
+          ref: ${{ steps.raceiq.outputs.commit }}
+          path: raceiq
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.5.0
+      - name: Install the tools
+        working-directory: raceiq
+        run: bun install --frozen-lockfile --ignore-scripts
+      - name: Check changed files
+        working-directory: raceiq
+        run: bun run packs:check --source "$GITHUB_WORKSPACE/packs" --base "HEAD^1" --report "$GITHUB_WORKSPACE/report"
+      - name: Build every pack
+        working-directory: raceiq
+        run: bun run packs:build --source "$GITHUB_WORKSPACE/packs" --version 0.0.1 --out "$RUNNER_TEMP/packs"
+      - name: Upload pictures before and after
+        id: pictures
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: changed-pictures
+          path: report/
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Write summary
+        if: ${{ !cancelled() }}
+        env:
+          ARTIFACT_URL: ${{ steps.pictures.outputs.artifact-url }}
+        run: |
+          if [ -f report/summary.md ]; then cat report/summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ -n "$ARTIFACT_URL" ]; then echo "[Download the changed pictures]($ARTIFACT_URL) and open \`index.html\` to see them before and after." >> "$GITHUB_STEP_SUMMARY"; fi

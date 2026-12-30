@@ -1,0 +1,106 @@
+name: Release packs
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, for example 1.2.0. A new major version is only for packs that current RaceIQ versions cannot read."
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+# One release at a time; a second run waits.
+concurrency:
+  group: release-packs
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - name: Look for this release
+        id: existing
+        run: |
+          if ! [[ "$VERSION" =~ ^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]; then echo "::error::The version must look like 1.2.0"; exit 1; fi
+          tag="game-packs-v$VERSION"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          releases="$(gh api --paginate "repos/$GH_REPO/releases" --jq '.[] | [.id, .draft, .tag_name] | @tsv')"
+          published="$(awk -F'\t' -v tag="$tag" '$2 == "false" && $3 == tag' <<< "$releases")"
+          tags="$(gh api "repos/$GH_REPO/git/matching-refs/tags/$tag" --jq '.[].ref')"
+          if [ -n "$published" ] || grep -qxF "refs/tags/$tag" <<< "$tags"; then
+            echo "$tag already exists; nothing was changed." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # A run that failed during its upload leaves a draft.
+          awk -F'\t' -v tag="$tag" '$2 == "true" && $3 == tag { print $1 }' <<< "$releases" | while read -r id; do
+            gh api --method DELETE "repos/$GH_REPO/releases/$id"
+          done
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          previous="$(gh release list --exclude-drafts --limit 100 --json tagName,isLatest --jq 'map(select(.isLatest))[0].tagName // ""')"
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        if: steps.existing.outputs.skip == 'false'
+        with:
+          path: packs
+          persist-credentials: false
+      # The tools that check and build packs are part of RaceIQ. `raceiq-commit` names the commit to use.
+      - name: Read the RaceIQ commit
+        if: steps.existing.outputs.skip == 'false'
+        id: raceiq
+        working-directory: packs
+        run: |
+          commit="$(tr -d '[:space:]' < raceiq-commit)"
+          if ! [[ "$commit" =~ ^[0-9a-f]{40}$ ]]; then echo "::error file=raceiq-commit::raceiq-commit must contain one full commit hash"; exit 1; fi
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        if: steps.existing.outputs.skip == 'false'
+        with:
+          repository: SpeedHQ/RaceIQ
+          ref: ${{ steps.raceiq.outputs.commit }}
+          path: raceiq
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+        if: steps.existing.outputs.skip == 'false'
+        with:
+          bun-version: 1.5.0
+      - name: Install the tools
+        if: steps.existing.outputs.skip == 'false'
+        working-directory: raceiq
+        run: bun install --frozen-lockfile --ignore-scripts
+      - name: Check every file
+        if: steps.existing.outputs.skip == 'false'
+        working-directory: raceiq
+        run: bun run packs:check --source "$GITHUB_WORKSPACE/packs"
+      - name: Download the last release
+        if: steps.existing.outputs.skip == 'false' && steps.existing.outputs.previous != ''
+        env:
+          PREVIOUS: ${{ steps.existing.outputs.previous }}
+        run: gh release download "$PREVIOUS" --dir previous
+      - name: Build packs
+        if: steps.existing.outputs.skip == 'false'
+        working-directory: raceiq
+        run: |
+          options=()
+          if [ -d "$GITHUB_WORKSPACE/previous" ]; then options=(--previous "$GITHUB_WORKSPACE/previous"); fi
+          bun run packs:build --source "$GITHUB_WORKSPACE/packs" --version "$VERSION" --out "$GITHUB_WORKSPACE/release" "${options[@]}" | tee "$RUNNER_TEMP/build.log"
+      # gh uploads to a draft and publishes it last, so the app never sees half a release.
+      - name: Publish
+        if: steps.existing.outputs.skip == 'false'
+        env:
+          TAG: ${{ steps.existing.outputs.tag }}
+        run: |
+          grep ' content ' "$RUNNER_TEMP/build.log" | sed 's/^/- /' > notes.md
+          gh release create "$TAG" release/* --target "$GITHUB_SHA" --title "Game packs $VERSION" --notes-file notes.md --latest
+          { echo "Published $TAG"; cat notes.md; } >> "$GITHUB_STEP_SUMMARY"
