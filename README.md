@@ -4,14 +4,14 @@ Track maps, car images, birds-eye track pictures, and car and track data for [Ra
 
 ## Change a track, image or data
 
-1. Edit or add files in the folder of the game, for example `ac-evo/tracks/monza.track.svg`, or `ac-evo/catalog/cars.csv` for car names.
+1. Edit or add files in the folder of the game, for example `ac-evo/maps/monza.track.svg`, or `ac-evo/data/cars.csv` for car names.
 2. Open a pull request. A check opens every changed file, follows every link between data and files, and names what is wrong. Its summary links to the changed pictures before and after.
 3. After it is merged, a maintainer publishes a new release. RaceIQ then downloads the packs that changed. New pictures and maps show at once, new names and corners after a restart.
 
 Rules that the check enforces:
 
-- Every file belongs to a car or track, and every file that a car or track names exists. Add a new car or track to the lists in `<game>/catalog` together with its files.
-- A car or track keeps its ID forever, because stored laps use it. Do not remove an entry and do not give its ID to something else. Changing the name is fine, except in `ac-evo/catalog/tracks.csv`, where the name and variant are the ID.
+- Every file belongs to a car or track, and every file that a car or track names exists. Add a new car or track to the lists in `<game>/data` together with its files.
+- A car or track keeps its ID forever, because stored laps use it. Do not remove an entry and do not give its ID to something else. Changing the name is fine, except in `ac-evo/data/tracks.csv`, where the name and variant are the ID.
 - A missing car image, track map or birds-eye picture is only a warning. `known-gaps.json` lists the few other exceptions with their reason.
 
 |File|Largest size|
@@ -32,16 +32,16 @@ Run the **Release packs** workflow on `main` with the new version. A game withou
 
 ## Layout
 
-Each folder is one game: `ac-evo`, `acc`, `ams2`, `f1-2025`, `fm-2023`, `gt7`, `iracing`, `lmu`, `raceroom`. A game with pictures or track maps gets a pack; the data of the others is part of RaceIQ itself.
+Each folder is one game: `ac-evo`, `acc`, `ams2`, `f1-2025`, `fm-2023`, `gt7`, `iracing`, `lmu`, `raceroom`. A game with pictures or track maps gets a pack; the data of the others is part of RaceIQ itself. Every game uses the same folders, and its pack has them too.
 
 |Path|Content|
 |---|---|
-|`<game>/catalog/`|Car and track lists, and other data about them|
-|`<game>/catalog/tracks/<layout>-segments.json`|Where each corner starts and ends in this game|
-|`<game>/tracks/<layout>.track.svg`|Track map with both track edges|
-|`<game>/public/`|Images for the browser: car images and `track-birds-eye/<game>/`|
-|`lmu/images/cars`, `ams2/cars`|Car images of these two games|
-|`iracing/iracing-track-maps`, `iracing/track-maps`|Official iRacing maps and the track edges made from them|
+|`<game>/data/`|Car and track lists, and other data about them|
+|`<game>/data/tracks/<layout>-segments.json`|Where each corner starts and ends in this game|
+|`<game>/maps/<layout>.track.svg`|Track map with both track edges|
+|`<game>/images/cars/`|Car images|
+|`<game>/images/tracks/`|Birds-eye track pictures, and `index.json` with the ground each picture covers|
+|`iracing/maps/source/`|Official iRacing maps, from which the maps in `iracing/maps/` are made|
 |`shared/tracks/meta/<layout>.json`|Corner names and numbers, for every game with this layout|
 |`shared/tracks/guides/<layout>.json`|Driving guide of a layout|
 

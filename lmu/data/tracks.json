@@ -4,135 +4,135 @@
   "trackAssets": [
     {
       "id": "bahrainwec_2023",
-      "trackSvg": "tracks/bahrainwec_2023.track.svg"
+      "trackSvg": "maps/bahrainwec_2023.track.svg"
     },
     {
       "id": "bahrainwec_2023-bahrainwec_endce",
-      "trackSvg": "tracks/bahrainwec_2023-bahrainwec_endce.track.svg"
+      "trackSvg": "maps/bahrainwec_2023-bahrainwec_endce.track.svg"
     },
     {
       "id": "bahrainwec_2023-bahrainwec_outer",
-      "trackSvg": "tracks/bahrainwec_2023-bahrainwec_outer.track.svg"
+      "trackSvg": "maps/bahrainwec_2023-bahrainwec_outer.track.svg"
     },
     {
       "id": "bahrainwec_2023-bahrainwec_paddock",
-      "trackSvg": "tracks/bahrainwec_2023-bahrainwec_paddock.track.svg"
+      "trackSvg": "maps/bahrainwec_2023-bahrainwec_paddock.track.svg"
     },
     {
       "id": "barcelona_2025",
-      "trackSvg": "tracks/barcelona_2025.track.svg"
+      "trackSvg": "maps/barcelona_2025.track.svg"
     },
     {
       "id": "cotawec_2024",
-      "trackSvg": "tracks/cotawec_2024.track.svg"
+      "trackSvg": "maps/cotawec_2024.track.svg"
     },
     {
       "id": "cotawec_2024-cotawec_national",
-      "trackSvg": "tracks/cotawec_2024-cotawec_national.track.svg"
+      "trackSvg": "maps/cotawec_2024-cotawec_national.track.svg"
     },
     {
       "id": "daytona_2026",
-      "trackSvg": "tracks/daytona_2026.track.svg"
+      "trackSvg": "maps/daytona_2026.track.svg"
     },
     {
       "id": "fujiwec_2023",
-      "trackSvg": "tracks/fujiwec_2023.track.svg"
+      "trackSvg": "maps/fujiwec_2023.track.svg"
     },
     {
       "id": "fujiwec_2023-fujiwec_cl",
-      "trackSvg": "tracks/fujiwec_2023-fujiwec_cl.track.svg"
+      "trackSvg": "maps/fujiwec_2023-fujiwec_cl.track.svg"
     },
     {
       "id": "imolawec_2024",
-      "trackSvg": "tracks/imolawec_2024.track.svg"
+      "trackSvg": "maps/imolawec_2024.track.svg"
     },
     {
       "id": "interlagos_2024",
-      "trackSvg": "tracks/interlagos_2024.track.svg"
+      "trackSvg": "maps/interlagos_2024.track.svg"
     },
     {
       "id": "lagunaseca_2026",
-      "trackSvg": "tracks/lagunaseca_2026.track.svg"
+      "trackSvg": "maps/lagunaseca_2026.track.svg"
     },
     {
       "id": "lemans_2023",
-      "trackSvg": "tracks/lemans_2023.track.svg"
+      "trackSvg": "maps/lemans_2023.track.svg"
     },
     {
       "id": "lemans_2023-lemanswec_mulsanne",
-      "trackSvg": "tracks/lemans_2023-lemanswec_mulsanne.track.svg"
+      "trackSvg": "maps/lemans_2023-lemanswec_mulsanne.track.svg"
     },
     {
       "id": "monza_2023",
-      "trackSvg": "tracks/monza_2023.track.svg"
+      "trackSvg": "maps/monza_2023.track.svg"
     },
     {
       "id": "monza_2023-monzawec_grande",
-      "trackSvg": "tracks/monza_2023-monzawec_grande.track.svg"
+      "trackSvg": "maps/monza_2023-monzawec_grande.track.svg"
     },
     {
       "id": "paulricard_2025",
-      "trackSvg": "tracks/paulricard_2025.track.svg"
+      "trackSvg": "maps/paulricard_2025.track.svg"
     },
     {
       "id": "paulricard_2025-paulricard1a-v2",
-      "trackSvg": "tracks/paulricard_2025-paulricard1a-v2.track.svg"
+      "trackSvg": "maps/paulricard_2025-paulricard1a-v2.track.svg"
     },
     {
       "id": "paulricard_2025-paulricard1a-v2-short",
-      "trackSvg": "tracks/paulricard_2025-paulricard1a-v2-short.track.svg"
+      "trackSvg": "maps/paulricard_2025-paulricard1a-v2-short.track.svg"
     },
     {
       "id": "paulricard_2025-paulricard3a",
-      "trackSvg": "tracks/paulricard_2025-paulricard3a.track.svg"
+      "trackSvg": "maps/paulricard_2025-paulricard3a.track.svg"
     },
     {
       "id": "paulricard_2025-paulricardelms",
-      "trackSvg": "tracks/paulricard_2025-paulricardelms.track.svg"
+      "trackSvg": "maps/paulricard_2025-paulricardelms.track.svg"
     },
     {
       "id": "portimaowec_2023",
-      "trackSvg": "tracks/portimaowec_2023.track.svg"
+      "trackSvg": "maps/portimaowec_2023.track.svg"
     },
     {
       "id": "portimaowec_2023-portimaowec",
-      "trackSvg": "tracks/portimaowec_2023-portimaowec.track.svg"
+      "trackSvg": "maps/portimaowec_2023-portimaowec.track.svg"
     },
     {
       "id": "qatar_2024",
-      "trackSvg": "tracks/qatar_2024.track.svg"
+      "trackSvg": "maps/qatar_2024.track.svg"
     },
     {
       "id": "qatar_2024-qatarwec_short",
-      "trackSvg": "tracks/qatar_2024-qatarwec_short.track.svg"
+      "trackSvg": "maps/qatar_2024-qatarwec_short.track.svg"
     },
     {
       "id": "sebring_2023",
-      "trackSvg": "tracks/sebring_2023.track.svg"
+      "trackSvg": "maps/sebring_2023.track.svg"
     },
     {
       "id": "sebring_2023-sebringwec_school",
-      "trackSvg": "tracks/sebring_2023-sebringwec_school.track.svg"
+      "trackSvg": "maps/sebring_2023-sebringwec_school.track.svg"
     },
     {
       "id": "silverstone_2025",
-      "trackSvg": "tracks/silverstone_2025.track.svg"
+      "trackSvg": "maps/silverstone_2025.track.svg"
     },
     {
       "id": "silverstone_2025-silverstone_national",
-      "trackSvg": "tracks/silverstone_2025-silverstone_national.track.svg"
+      "trackSvg": "maps/silverstone_2025-silverstone_national.track.svg"
     },
     {
       "id": "silverstone_2025-silverstoneelms",
-      "trackSvg": "tracks/silverstone_2025-silverstoneelms.track.svg"
+      "trackSvg": "maps/silverstone_2025-silverstoneelms.track.svg"
     },
     {
       "id": "spa_2023",
-      "trackSvg": "tracks/spa_2023.track.svg"
+      "trackSvg": "maps/spa_2023.track.svg"
     },
     {
       "id": "spa_2023-spawec_endce",
-      "trackSvg": "tracks/spa_2023-spawec_endce.track.svg"
+      "trackSvg": "maps/spa_2023-spawec_endce.track.svg"
     }
   ],
   "tracks": [
@@ -152,7 +152,7 @@
         0.319105515245215,
         0.7395775065607961
       ],
-      "trackSvg": "tracks/bahrainwec_2023.track.svg"
+      "trackSvg": "maps/bahrainwec_2023.track.svg"
     },
     {
       "id": "bahrainwec_2023/bahrainwec_endce",
@@ -170,7 +170,7 @@
         0.35439864232950197,
         0.5246096440251536
       ],
-      "trackSvg": "tracks/bahrainwec_2023-bahrainwec_endce.track.svg"
+      "trackSvg": "maps/bahrainwec_2023-bahrainwec_endce.track.svg"
     },
     {
       "id": "bahrainwec_2023/bahrainwec_outer",
@@ -188,7 +188,7 @@
         0.4860804961756428,
         0.6797508642052563
       ],
-      "trackSvg": "tracks/bahrainwec_2023-bahrainwec_outer.track.svg"
+      "trackSvg": "maps/bahrainwec_2023-bahrainwec_outer.track.svg"
     },
     {
       "id": "bahrainwec_2023/bahrainwec_paddock",
@@ -206,7 +206,7 @@
         0.3245063116577161,
         0.6302143988171292
       ],
-      "trackSvg": "tracks/bahrainwec_2023-bahrainwec_paddock.track.svg"
+      "trackSvg": "maps/bahrainwec_2023-bahrainwec_paddock.track.svg"
     },
     {
       "id": "barcelona_2025/barcelonaelms",
@@ -224,7 +224,7 @@
         0.35167448721499706,
         0.7211610120489224
       ],
-      "trackSvg": "tracks/barcelona_2025.track.svg"
+      "trackSvg": "maps/barcelona_2025.track.svg"
     },
     {
       "id": "cotawec_2024/cotawec",
@@ -242,7 +242,7 @@
         0.3023690927973942,
         0.7007420643661304
       ],
-      "trackSvg": "tracks/cotawec_2024.track.svg"
+      "trackSvg": "maps/cotawec_2024.track.svg"
     },
     {
       "id": "cotawec_2024/cotawec_national",
@@ -260,7 +260,7 @@
         0.3528569845293823,
         0.5565271923536212
       ],
-      "trackSvg": "tracks/cotawec_2024-cotawec_national.track.svg"
+      "trackSvg": "maps/cotawec_2024-cotawec_national.track.svg"
     },
     {
       "id": "daytona_2026/daytonarc",
@@ -278,7 +278,7 @@
         0.21156264477101752,
         0.6440847236427046
       ],
-      "trackSvg": "tracks/daytona_2026.track.svg"
+      "trackSvg": "maps/daytona_2026.track.svg"
     },
     {
       "id": "fujiwec_2023/fujiwec",
@@ -296,7 +296,7 @@
         0.41225012131964134,
         0.6613795510849457
       ],
-      "trackSvg": "tracks/fujiwec_2023.track.svg"
+      "trackSvg": "maps/fujiwec_2023.track.svg"
     },
     {
       "id": "fujiwec_2023/fujiwec_cl",
@@ -314,7 +314,7 @@
         0.4153453665329686,
         0.6586289433774167
       ],
-      "trackSvg": "tracks/fujiwec_2023-fujiwec_cl.track.svg"
+      "trackSvg": "maps/fujiwec_2023-fujiwec_cl.track.svg"
     },
     {
       "id": "imolawec_2024/imolaelms",
@@ -332,7 +332,7 @@
         0.24764785430397493,
         0.5578093278051657
       ],
-      "trackSvg": "tracks/imolawec_2024.track.svg"
+      "trackSvg": "maps/imolawec_2024.track.svg"
     },
     {
       "id": "imolawec_2024/imolawec",
@@ -350,7 +350,7 @@
         0.24764785430397493,
         0.5578093278051657
       ],
-      "trackSvg": "tracks/imolawec_2024.track.svg"
+      "trackSvg": "maps/imolawec_2024.track.svg"
     },
     {
       "id": "interlagos_2024/interlagoswec",
@@ -368,7 +368,7 @@
         0.3047848674363612,
         0.7459032726800177
       ],
-      "trackSvg": "tracks/interlagos_2024.track.svg"
+      "trackSvg": "maps/interlagos_2024.track.svg"
     },
     {
       "id": "lagunaseca_2026/lagunaseca",
@@ -386,7 +386,7 @@
         0.3912747595423117,
         0.7937415466013161
       ],
-      "trackSvg": "tracks/lagunaseca_2026.track.svg"
+      "trackSvg": "maps/lagunaseca_2026.track.svg"
     },
     {
       "id": "lemans_2023/lemanswec",
@@ -404,7 +404,7 @@
         0.13942278847461861,
         0.5673451966994755
       ],
-      "trackSvg": "tracks/lemans_2023.track.svg"
+      "trackSvg": "maps/lemans_2023.track.svg"
     },
     {
       "id": "lemans_2023/lemanswec_mulsanne",
@@ -422,7 +422,7 @@
         0.1400709972424834,
         0.56533368444737
       ],
-      "trackSvg": "tracks/lemans_2023-lemanswec_mulsanne.track.svg"
+      "trackSvg": "maps/lemans_2023-lemanswec_mulsanne.track.svg"
     },
     {
       "id": "monza_2023/monzawec",
@@ -440,7 +440,7 @@
         0.34567236822854797,
         0.6579217400821453
       ],
-      "trackSvg": "tracks/monza_2023.track.svg"
+      "trackSvg": "maps/monza_2023.track.svg"
     },
     {
       "id": "monza_2023/monzawec_grande",
@@ -458,7 +458,7 @@
         0.3416242631165264,
         0.6558063457144023
       ],
-      "trackSvg": "tracks/monza_2023-monzawec_grande.track.svg"
+      "trackSvg": "maps/monza_2023-monzawec_grande.track.svg"
     },
     {
       "id": "paulricard_2025/paulricard1a",
@@ -476,7 +476,7 @@
         0.27297177890642843,
         0.5984874599243295
       ],
-      "trackSvg": "tracks/paulricard_2025.track.svg"
+      "trackSvg": "maps/paulricard_2025.track.svg"
     },
     {
       "id": "paulricard_2025/paulricard1a-v2",
@@ -494,7 +494,7 @@
         0.2775691424579439,
         0.5998918430781452
       ],
-      "trackSvg": "tracks/paulricard_2025-paulricard1a-v2.track.svg"
+      "trackSvg": "maps/paulricard_2025-paulricard1a-v2.track.svg"
     },
     {
       "id": "paulricard_2025/paulricard1a-v2-short",
@@ -512,7 +512,7 @@
         0.3088371327839904,
         0.6672335348669923
       ],
-      "trackSvg": "tracks/paulricard_2025-paulricard1a-v2-short.track.svg"
+      "trackSvg": "maps/paulricard_2025-paulricard1a-v2-short.track.svg"
     },
     {
       "id": "paulricard_2025/paulricard3a",
@@ -530,7 +530,7 @@
         0.21008511329623114,
         0.6831174408932461
       ],
-      "trackSvg": "tracks/paulricard_2025-paulricard3a.track.svg"
+      "trackSvg": "maps/paulricard_2025-paulricard3a.track.svg"
     },
     {
       "id": "paulricard_2025/paulricardelms",
@@ -548,7 +548,7 @@
         0.27522889954566293,
         0.6032653216539674
       ],
-      "trackSvg": "tracks/paulricard_2025-paulricardelms.track.svg"
+      "trackSvg": "maps/paulricard_2025-paulricardelms.track.svg"
     },
     {
       "id": "portimaowec_2023/portimaoelms",
@@ -566,7 +566,7 @@
         0.21155470309010013,
         0.5588887562554883
       ],
-      "trackSvg": "tracks/portimaowec_2023.track.svg"
+      "trackSvg": "maps/portimaowec_2023.track.svg"
     },
     {
       "id": "portimaowec_2023/portimaowec",
@@ -584,7 +584,7 @@
         0.21155470309010013,
         0.5588887562554883
       ],
-      "trackSvg": "tracks/portimaowec_2023-portimaowec.track.svg"
+      "trackSvg": "maps/portimaowec_2023-portimaowec.track.svg"
     },
     {
       "id": "qatar_2024/qatarwec",
@@ -602,7 +602,7 @@
         0.28277084321352264,
         0.6583198573889631
       ],
-      "trackSvg": "tracks/qatar_2024.track.svg"
+      "trackSvg": "maps/qatar_2024.track.svg"
     },
     {
       "id": "qatar_2024/qatarwec_short",
@@ -620,7 +620,7 @@
         0.37332406609547275,
         0.7487004400415715
       ],
-      "trackSvg": "tracks/qatar_2024-qatarwec_short.track.svg"
+      "trackSvg": "maps/qatar_2024-qatarwec_short.track.svg"
     },
     {
       "id": "sebring_2023/sebringwec",
@@ -638,7 +638,7 @@
         0.36570500218764046,
         0.6182923075752748
       ],
-      "trackSvg": "tracks/sebring_2023.track.svg"
+      "trackSvg": "maps/sebring_2023.track.svg"
     },
     {
       "id": "sebring_2023/sebringwec_school",
@@ -656,7 +656,7 @@
         0.3357251223047097,
         0.5067950195395473
       ],
-      "trackSvg": "tracks/sebring_2023-sebringwec_school.track.svg"
+      "trackSvg": "maps/sebring_2023-sebringwec_school.track.svg"
     },
     {
       "id": "silverstone_2025/silverstone_international",
@@ -674,7 +674,7 @@
         0.2944706682240347,
         0.8138511083565442
       ],
-      "trackSvg": "tracks/silverstone_2025.track.svg"
+      "trackSvg": "maps/silverstone_2025.track.svg"
     },
     {
       "id": "silverstone_2025/silverstone_national",
@@ -692,7 +692,7 @@
         0.2805952572933912,
         0.6769520428010362
       ],
-      "trackSvg": "tracks/silverstone_2025-silverstone_national.track.svg"
+      "trackSvg": "maps/silverstone_2025-silverstone_national.track.svg"
     },
     {
       "id": "silverstone_2025/silverstoneelms",
@@ -710,7 +710,7 @@
         0.2694917697852985,
         0.5608421450242006
       ],
-      "trackSvg": "tracks/silverstone_2025-silverstoneelms.track.svg"
+      "trackSvg": "maps/silverstone_2025-silverstoneelms.track.svg"
     },
     {
       "id": "silverstone_2025/silverstonewec",
@@ -728,7 +728,7 @@
         0.2950092519172098,
         0.7089008450066502
       ],
-      "trackSvg": "tracks/silverstone_2025-silverstoneelms.track.svg"
+      "trackSvg": "maps/silverstone_2025-silverstoneelms.track.svg"
     },
     {
       "id": "spa_2023/spaelms",
@@ -746,7 +746,7 @@
         0.31103613021840665,
         0.7070770142449968
       ],
-      "trackSvg": "tracks/spa_2023.track.svg"
+      "trackSvg": "maps/spa_2023.track.svg"
     },
     {
       "id": "spa_2023/spawec",
@@ -764,7 +764,7 @@
         0.31103613021840665,
         0.7070770142449968
       ],
-      "trackSvg": "tracks/spa_2023.track.svg"
+      "trackSvg": "maps/spa_2023.track.svg"
     },
     {
       "id": "spa_2023/spawec_endce",
@@ -782,7 +782,7 @@
         0.31103613021840665,
         0.7070770142449968
       ],
-      "trackSvg": "tracks/spa_2023-spawec_endce.track.svg"
+      "trackSvg": "maps/spa_2023-spawec_endce.track.svg"
     }
   ]
 }
