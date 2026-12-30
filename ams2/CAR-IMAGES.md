@@ -1,6 +1,6 @@
 # AMS2 car thumbnails
 
-RaceIQ includes one WebP thumbnail per AMS2 car at `ams2/images/cars/<catalogue-car-id>.webp`. The numeric ID comes from `ams2/data/cars.json`.
+RaceIQ includes one WebP thumbnail per AMS2 car at `ams2/images/cars/<catalogue-car-id>.webp`. The numeric ID comes from `ams2/cars.json`.
 
 The 264 committed thumbnails cover the 260 cars of the AMS2 1.6 catalogue and these four AMS2 1.7 cars:
 
