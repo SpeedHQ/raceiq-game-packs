@@ -46,7 +46,3 @@ Each folder is one game: `ac-evo`, `acc`, `ams2`, `f1-2025`, `fm-2023`, `gt7`, `
 |`shared/tracks/guides/<layout>.json`|Driving guide of a layout|
 
 `<layout>` is the `commonTrackName` in the track list.
-
-## Rights
-
-The images show content of the games, which belongs to its owners. RaceIQ is not affiliated with them. To ask for a file to be removed, [open an issue](https://github.com/SpeedHQ/raceiq-game-packs/issues).
