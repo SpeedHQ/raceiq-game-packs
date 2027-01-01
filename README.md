@@ -17,7 +17,7 @@ Rules that the check enforces:
 |File|Largest size|
 |---|---|
 |Track maps (`.svg`)|2 MB|
-|Birds-eye pictures (`.webp`)|3 MB, 4096 pixels per side|
+|Birds-eye pictures and car images (`.webp`)|3 MB, 4096 pixels per side|
 |Car images (`.png`, `.jpg`)|1 MB, 4096 pixels per side|
 |Lists (`.csv`)|2 MB|
 |Other data (`.json`)|10 MB|
